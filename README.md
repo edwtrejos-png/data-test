@@ -21,4 +21,10 @@ git push origin main
 #Comandos docker
 
 #Crear imagen
-docker build -y jupyter_notebook
+docker build -t jupyter_notebook
+
+#Listar imagenes
+docker images
+
+#Crear contenedor
+docker run -d -p 8000:8888 --name jupyter jupyter_notebook
