@@ -36,3 +36,9 @@ docker ps
 
 #log de ejecucion
 docker logs -f jupyter
+
+#Eliminar una imagen
+docker rmi -f <<nombre_imagen>>
+
+#Eliminar un contenedor
+docker rm -f jupyter
