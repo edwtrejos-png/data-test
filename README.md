@@ -16,3 +16,9 @@ git commit -m "descrición"
 
 -- 5.Empujar la cambios a la rama main al repositorio remoto
 git push origin main
+
+--------------------------------------------------------
+#Comandos docker
+
+#Crear imagen
+docker build -y jupyter_notebook
