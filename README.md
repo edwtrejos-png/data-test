@@ -17,14 +17,22 @@ git commit -m "descrición"
 -- 5.Empujar la cambios a la rama main al repositorio remoto
 git push origin main
 
+git add . && git commit -m "sesion 2" && git push
+
 --------------------------------------------------------
 #Comandos docker
 
 #Crear imagen
-docker build -t jupyter_notebook
+docker build -t jupyter_notebook .
 
 #Listar imagenes
 docker images
 
 #Crear contenedor
 docker run -d -p 8000:8888 --name jupyter jupyter_notebook
+
+#estado del contenedor
+docker ps
+
+#log de ejecucion
+docker logs -f jupyter
