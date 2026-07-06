@@ -61,3 +61,15 @@ problemas de ambientes
 import sys
 !{sys.executable} -m pip install pandas
 !{sys.executable} -m pip install sqlalchemy
+
+mport sys
+import os
+
+print("Ruta del Python activo:")
+print(sys.executable)
+
+print("\n¿Está activo un entorno virtual?")
+if 'VIRTUAL_ENV' in os.environ:
+    print(f"Sí, estás usando el entorno virtual en: {os.environ['VIRTUAL_ENV']}")
+else:
+    print("No directamente a través de variables de entorno (posiblemente usando el Python global de Codespaces o un entorno administrado por conda/jupyter).")
