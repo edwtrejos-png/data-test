@@ -42,3 +42,17 @@ docker rmi -f <<nombre_imagen>>
 
 #Eliminar un contenedor
 docker rm -f jupyter
+
+----------------------------------------
+Sesion 2
+
+Python
+
+#instalar paquetes 
+pip install -r requirements.txt
+
+----------------------------------------
+Sesion 3
+
+Iniciar el servidor mysql
+docker compose up
