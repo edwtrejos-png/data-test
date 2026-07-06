@@ -56,3 +56,8 @@ Sesion 3
 
 Iniciar el servidor mysql
 docker compose up
+
+problemas de ambientes
+import sys
+!{sys.executable} -m pip install pandas
+!{sys.executable} -m pip install sqlalchemy
